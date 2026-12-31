@@ -1,0 +1,17 @@
+{
+  "name": "費曼英文小老師｜國中英語學習網",
+  "short_name": "費曼英文",
+  "description": "專為國中生設計的費曼學習法英語文法練習網站，支援手機與平板操作。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F7FB",
+  "theme_color": "#4F46E5",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%234F46E5'/%3E%3Cpath d='M52 132V64L96 92L140 64V132' stroke='white' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='96' cy='54' r='12' fill='%23FBBF24'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
